@@ -1,0 +1,13 @@
+
+.btn {
+    background-color: blue;
+    color: white;
+    width: 100%;
+}
+.img-fluid {
+    border-radius: 8px;
+    background-color: aliceblue;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+}
